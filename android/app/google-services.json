@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "666219074624",
+    "project_id": "pushnotifee-707ed",
+    "storage_bucket": "pushnotifee-707ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666219074624:android:e5ecc895ffa0a18261fba5",
+        "android_client_info": {
+          "package_name": "com.pushnotifee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnD6tyH_gRvt2N2T4imZhhLcR8dic1JBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
